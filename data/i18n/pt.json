@@ -1,7 +1,7 @@
 {
   "_meta": {
     "targetLang": "pt",
-    "coverage": "313/313",
+    "coverage": "315/315",
     "generatedBy": "LLM translation (Claude) during agent sessions, 2026-07-25 – 2026-07-30",
     "method": "No TRANSLATE_ENDPOINT backend is configured for this project. scripts/translate.js normalizes this cache and reports coverage, but it did NOT author these strings — an LLM did. Re-running translate.js against a configured MT backend would REPLACE them with different (and for this subject matter, likely weaker) output. See cronologia/core#9.",
     "note": "GENERATED machine-translation cache — do not hand-edit; regenerate instead. English is authoritative and every non-English page carries a visible machine-translated disclaimer.",
@@ -321,6 +321,8 @@
     "Études Traditionnelles (journal)": "Études Traditionnelles (revista)",
     "≠ 'philosophia perennis' in academic philosophy": "≠ 'philosophia perennis' na filosofia acadêmica",
     "🌳 Lineage tree": "🌳 Árvore de linhagem",
-    "📚 Works timeline": "📚 Linha do tempo das obras"
+    "📚 Works timeline": "📚 Linha do tempo das obras",
+    "b. 1933": "n. 1933",
+    "b. 1960 / b. 1961": "n. 1960 / n. 1961"
   }
 }

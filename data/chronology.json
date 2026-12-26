@@ -114,6 +114,7 @@
   ],
   "events": [
     {
+      "id": "steuco-coins-philosophia-perennis",
       "year": 1540,
       "date": "1540",
       "dateVerified": true,
@@ -129,6 +130,7 @@
       ]
     },
     {
+      "id": "guenons-first-books",
       "year": 1921,
       "date": "1921",
       "dateVerified": true,
@@ -143,6 +145,7 @@
       ]
     },
     {
+      "id": "lerreur-spirite",
       "year": 1923,
       "date": "1923",
       "dateVerified": true,
@@ -158,6 +161,7 @@
       ]
     },
     {
+      "id": "orient-et-occident",
       "year": 1924,
       "date": "1924",
       "dateVerified": true,
@@ -172,6 +176,7 @@
       ]
     },
     {
+      "id": "lhomme-et-son-devenir-selon-le-vedanta",
       "year": 1925,
       "date": "1925",
       "dateVerified": true,
@@ -188,6 +193,7 @@
       ]
     },
     {
+      "id": "regnabit-episode",
       "year": 1925,
       "date": "1925/1927",
       "dateVerified": true,
@@ -204,6 +210,7 @@
       ]
     },
     {
+      "id": "la-crise-du-monde-moderne",
       "year": 1927,
       "date": "1927",
       "dateVerified": true,
@@ -218,6 +225,7 @@
       ]
     },
     {
+      "id": "autorite-spirituelle-et-pouvoir-temporel",
       "year": 1929,
       "date": "1929",
       "dateVerified": true,
@@ -233,6 +241,7 @@
       ]
     },
     {
+      "id": "guenon-settles-in-cairo",
       "year": 1930,
       "date": "1930",
       "dateVerified": true,
@@ -247,6 +256,7 @@
       ]
     },
     {
+      "id": "coomaraswamys-metaphysical-turn",
       "year": 1932,
       "date": "1932",
       "dateVerified": true,
@@ -263,6 +273,7 @@
       ]
     },
     {
+      "id": "evolas-revolt-against-the-modern-world",
       "year": 1934,
       "date": "1934",
       "dateVerified": true,
@@ -278,6 +289,7 @@
       ]
     },
     {
+      "id": "schuons-first-book-leitgedanken-zur-urbesinnung",
       "year": 1935,
       "date": "1935",
       "dateVerified": true,
@@ -292,6 +304,7 @@
       ]
     },
     {
+      "id": "etudes-traditionnelles-is-born",
       "year": 1936,
       "date": "1936-01",
       "dateVerified": true,
@@ -307,6 +320,7 @@
       ]
     },
     {
+      "id": "evolas-racial-doctrine",
       "year": 1938,
       "date": "1938/1941",
       "dateVerified": true,
@@ -322,6 +336,7 @@
       ]
     },
     {
+      "id": "peaks-and-lamas",
       "year": 1939,
       "date": "1939",
       "dateVerified": true,
@@ -336,6 +351,7 @@
       ]
     },
     {
+      "id": "betteshanger-summer-school",
       "year": 1939,
       "date": "1939-07-01/1939-07-09",
       "dateVerified": true,
@@ -350,6 +366,7 @@
       ]
     },
     {
+      "id": "look-to-the-land-coins-organic-farming",
       "year": 1940,
       "date": "1940-05",
       "dateVerified": true,
@@ -366,6 +383,7 @@
       ]
     },
     {
+      "id": "reign-of-quantity",
       "year": 1945,
       "date": "1945",
       "dateVerified": true,
@@ -380,6 +398,7 @@
       ]
     },
     {
+      "id": "huxleys-other-perennial-philosophy",
       "year": 1945,
       "date": "1945",
       "dateVerified": true,
@@ -395,6 +414,7 @@
       ]
     },
     {
+      "id": "death-of-ananda-coomaraswamy",
       "year": 1947,
       "date": "1947-09-09",
       "dateVerified": true,
@@ -408,6 +428,7 @@
       ]
     },
     {
+      "id": "transcendent-unity-of-religions",
       "year": 1948,
       "date": "1948",
       "dateVerified": true,
@@ -422,6 +443,7 @@
       ]
     },
     {
+      "id": "death-of-rene-guenon",
       "year": 1951,
       "date": "1951-01-07",
       "dateVerified": true,
@@ -435,6 +457,7 @@
       ]
     },
     {
+      "id": "evola-tried-and-acquitted-at-first-instance",
       "year": 1951,
       "date": "1951-11-20",
       "dateVerified": true,
@@ -451,6 +474,7 @@
       ]
     },
     {
+      "id": "sacred-art-in-east-and-west",
       "year": 1958,
       "date": "1958",
       "dateVerified": true,
@@ -465,6 +489,7 @@
       ]
     },
     {
+      "id": "religions-of-man",
       "year": 1958,
       "date": "1958",
       "dateVerified": true,
@@ -481,6 +506,7 @@
       ]
     },
     {
+      "id": "understanding-islam",
       "year": 1961,
       "date": "1961",
       "dateVerified": true,
@@ -496,6 +522,7 @@
       ]
     },
     {
+      "id": "evolas-postwar-canon",
       "year": 1961,
       "date": "1953/1961",
       "dateVerified": true,
@@ -511,6 +538,7 @@
       ]
     },
     {
+      "id": "logic-and-transcendence",
       "year": 1975,
       "date": "1975",
       "dateVerified": true,
@@ -526,6 +554,7 @@
       ]
     },
     {
+      "id": "temenos-launches",
       "year": 1980,
       "date": "1980",
       "dateVerified": true,
@@ -541,6 +570,7 @@
       ]
     },
     {
+      "id": "nasrs-gifford-lectures",
       "year": 1981,
       "date": "1981",
       "dateVerified": true,
@@ -558,6 +588,7 @@
       ]
     },
     {
+      "id": "lingss-muhammad",
       "year": 1983,
       "date": "1983",
       "dateVerified": true,
@@ -573,6 +604,7 @@
       ]
     },
     {
+      "id": "etudes-traditionnelles-ends",
       "year": 1992,
       "date": "1992-12",
       "dateVerified": true,
@@ -587,6 +619,7 @@
       ]
     },
     {
+      "id": "anglophone-republication-of-evola",
       "year": 1995,
       "date": "1995/2026",
       "dateVerified": true,
@@ -603,6 +636,7 @@
       ]
     },
     {
+      "id": "carvalho-fedeli-exchange-on-guenon",
       "year": 2001,
       "date": "2001-01-28/2001-02-03",
       "dateVerified": true,
@@ -618,6 +652,7 @@
       ]
     },
     {
+      "id": "against-the-modern-world",
       "year": 2004,
       "date": "2004",
       "dateVerified": true,
@@ -632,6 +667,7 @@
       ]
     },
     {
+      "id": "prince-of-wales-addresses-the-sacred-web",
       "year": 2006,
       "date": "2006-09-23/2006-09-24",
       "dateVerified": true,
@@ -649,6 +685,7 @@
       ]
     },
     {
+      "id": "dugins-fourth-political-theory",
       "year": 2009,
       "date": "2009",
       "dateVerified": true,
@@ -665,6 +702,7 @@
       ]
     },
     {
+      "id": "read-as-concealment",
       "year": 2009,
       "date": "2009-04-25/2011-11-19",
       "dateVerified": true,
@@ -680,6 +718,7 @@
       ]
     },
     {
+      "id": "islamization-reading-stated-in-the-curso-online",
       "year": 2009,
       "date": "2009-07-18/2010-01-16",
       "dateVerified": true,
@@ -695,6 +734,7 @@
       ]
     },
     {
+      "id": "transcendent-unity-of-religions-granted",
       "year": 2009,
       "date": "2009-10-17/2012-04-21",
       "dateVerified": true,
@@ -712,6 +752,7 @@
       ]
     },
     {
+      "id": "harmony-and-the-royal-reception",
       "year": 2010,
       "date": "2010",
       "dateVerified": true,
@@ -727,6 +768,7 @@
       ]
     },
     {
+      "id": "credit-where-he-gives-it",
       "year": 2010,
       "date": "2010-01-09/2013-07-13",
       "dateVerified": true,
@@ -745,6 +787,7 @@
       ]
     },
     {
+      "id": "carvalhos-objection-to-guenons-metaphysical",
       "year": 2010,
       "date": "2010-12-18/2011-01-29",
       "dateVerified": true,
@@ -760,6 +803,7 @@
       ]
     },
     {
+      "id": "carvalho-dugin-debate-as-a-contest-over",
       "year": 2011,
       "date": "2011-03-26/2011-05-07",
       "dateVerified": true,
@@ -777,6 +821,7 @@
       ]
     },
     {
+      "id": "hanegraaffs-esotericism-and-the-academy",
       "year": 2012,
       "date": "2012",
       "dateVerified": true,
@@ -791,6 +836,7 @@
       ]
     },
     {
+      "id": "carvalho-denies-having-introduced-guenon",
       "year": 2013,
       "date": "2013-06-01",
       "dateVerified": true,
@@ -805,6 +851,7 @@
       ]
     },
     {
+      "id": "guenons-french-catholic-reception-as-told",
       "year": 2013,
       "date": "2013-10-26",
       "dateVerified": true,
@@ -821,6 +868,7 @@
       ]
     },
     {
+      "id": "guenons-theory-of-initiation-read-against",
       "year": 2014,
       "date": "2014-04-19",
       "dateVerified": true,
@@ -835,6 +883,7 @@
       ]
     },
     {
+      "id": "as-garras-da-esfinge-the-islamization-reading",
       "year": 2016,
       "date": "2016-07/2016-10",
       "dateVerified": true,
@@ -850,6 +899,7 @@
       ]
     },
     {
+      "id": "bannon-evola-episode",
       "year": 2017,
       "date": "2017-02-10",
       "dateVerified": true,
@@ -866,6 +916,7 @@
       ]
     },
     {
+      "id": "war-for-eternity",
       "year": 2020,
       "date": "2020",
       "dateVerified": true,
@@ -884,6 +935,7 @@
       ]
     },
     {
+      "id": "box-essencial-guenon",
       "year": 2022,
       "date": "2022",
       "dateVerified": true,
@@ -899,6 +951,7 @@
       ]
     },
     {
+      "id": "sedgwicks-traditionalism",
       "year": 2023,
       "date": "2023",
       "dateVerified": true,
@@ -916,6 +969,7 @@
   ],
   "figures": [
     {
+      "id": "rene-guenon",
       "name": "René Guénon",
       "role": "Founder-metaphysician of the school; his 1921–1951 corpus defines 'Tradition', the critique of modernity and the primacy of metaphysics; Paris, then Cairo from 1930.",
       "dates": "1886–1951",
@@ -925,6 +979,7 @@
       ]
     },
     {
+      "id": "ananda-k-coomaraswamy",
       "name": "Ananda K. Coomaraswamy",
       "role": "Ceylonese-British art historian and Boston MFA curator; after his 1932 metaphysical turn, the school's comparativist of traditional art, Vedanta and Platonism.",
       "dates": "1877–1947",
@@ -934,6 +989,7 @@
       ]
     },
     {
+      "id": "frithjof-schuon-as-author",
       "name": "Frithjof Schuon (as author)",
       "role": "The school's most systematic expositor: 'The Transcendent Unity of Religions' (1948) and some twenty further books on the religio perennis. His order, the Maryamiyya, is the sibling tariqa project's subject. A short interview published by his own publisher, World Wisdom, has him state the position in compressed form: the metaphysics is Hinduism while the religion and the framework are Islam; syncretism is an error, though a certain syncretism is possible in pure esoterism; religion is an adaptation able to save everyone where philosophy cannot; and metaphysical truth, not religion alone, is what draws him to God. The footage carries no date and the publisher's page could not be reached, so when it was filmed is undetermined (to verify), and the captions are poor enough that this is paraphrase and never quotation.",
       "dates": "1907–1998",
@@ -944,6 +1000,7 @@
       ]
     },
     {
+      "id": "julius-evola",
       "name": "Julius Evola",
       "role": "The political adaptation: warrior-regal Traditionalism ('Revolt Against the Modern World', 1934), against Guénon's priority of the sacerdotal; never a fascist party member, self-styled 'superfascista' at his 1951 trial (acquitted at first instance; the sources disagree on whether the 1954 appeal ended in a conviction or an amnesty); chief ideologue of the postwar Italian radical right per scholarship, revived by the 2010s alt-right.",
       "dates": "1898–1974",
@@ -956,6 +1013,7 @@
       ]
     },
     {
+      "id": "seyyed-hossein-nasr",
       "name": "Seyyed Hossein Nasr",
       "role": "The academic institutionalizer: Gifford Lectures 1981 ('Knowledge and the Sacred') — first Muslim Gifford lecturer per the Gifford records — 'sacred science' and Islamic environmentalism. He left Temple University in 1984 for George Washington University as University Professor of Islamic Studies and, per his official biography, that same year founded the Foundation for Traditional Studies, 'promoting traditional wisdom and publishing the journal Sophia'. The university listed him as University Professor Emeritus when its page was consulted on 26 December 2026. His standing inside Schuon's order is the tariqa project's subject, not this one's.",
       "dates": "b. 1933",
@@ -969,6 +1027,7 @@
       ]
     },
     {
+      "id": "martin-lings-as-author",
       "name": "Martin Lings (as author)",
       "role": "Keeper of Oriental manuscripts at the British Museum/Library; the prize-winning 'Muhammad' (1983) and Shakespeare-as-sacred-art studies.",
       "dates": "1909–2005",
@@ -978,6 +1037,7 @@
       ]
     },
     {
+      "id": "titus-burckhardt",
       "name": "Titus Burckhardt",
       "role": "Theorist of sacred art ('Sacred Art in East and West', 1958; 'Art of Islam', 1976); Fez and Chartres monographs; UNESCO consultant on Fez.",
       "dates": "1908–1984",
@@ -987,6 +1047,7 @@
       ]
     },
     {
+      "id": "huston-smith",
       "name": "Huston Smith",
       "role": "American comparative religion's public face ('The Religions of Man', 1958); openly perennialist from 'Forgotten Truth' (1976) under Schuon's influence — the bridge into US classrooms.",
       "dates": "1919–2016",
@@ -997,6 +1058,7 @@
       ]
     },
     {
+      "id": "marco-pallis",
       "name": "Marco Pallis",
       "role": "Mountaineer-author ('Peaks and Lamas', 1939); Tibetan Buddhism's Traditionalist interpreter and Guénon translator.",
       "dates": "1895–1989",
@@ -1006,6 +1068,7 @@
       ]
     },
     {
+      "id": "lord-northbourne-walter-james",
       "name": "Lord Northbourne (Walter James)",
       "role": "Agronomist peer who coined 'organic farming' ('Look to the Land', 1940) and later translated Guénon and Burckhardt — the school's link to the organic movement.",
       "dates": "1896–1982",
@@ -1016,6 +1079,7 @@
       ]
     },
     {
+      "id": "jean-louis-michon",
       "name": "Jean-Louis Michon",
       "role": "French scholar-translator of Moroccan Sufism and Islamic art; UNESCO cultural-heritage work in Morocco; perennialist author.",
       "dates": "1924–2013",
@@ -1025,6 +1089,7 @@
       ]
     },
     {
+      "id": "aldous-huxley",
       "name": "Aldous Huxley",
       "role": "Contrast figure: his 'The Perennial Philosophy' (1945) popularized the phrase in a universalist-mystical sense unconnected to — and rejected by — the Guénonian school.",
       "dates": "1894–1963",
@@ -1034,6 +1099,7 @@
       ]
     },
     {
+      "id": "mircea-eliade",
       "name": "Mircea Eliade",
       "role": "The contested case: he read Guénon and Evola in interwar Romania; Sedgwick treats him as a concealed 'soft' Traditionalist, while Davide Marino (Aries, 2022) and the earlier Italian reassessment call the affinity a myth — the site records the debate, not a verdict.",
       "dates": "1907–1986",
@@ -1045,6 +1111,7 @@
       ]
     },
     {
+      "id": "mark-sedgwick-wouter-hanegraaff",
       "name": "Mark Sedgwick & Wouter Hanegraaff",
       "role": "The historians of the school: Sedgwick (Aarhus; 'Against the Modern World' 2004, 'Traditionalism' 2023, the Traditionalists blog) and Hanegraaff (Amsterdam; Traditionalism as 'religionism' within esotericism studies).",
       "dates": "b. 1960 / b. 1961",
@@ -1461,6 +1528,7 @@
     ]
   },
   "chronologySpine": {},
+  "sourcing": {},
   "references": [
     {
       "id": "wikipedia-traditionalism",
