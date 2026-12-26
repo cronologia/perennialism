@@ -9,7 +9,7 @@
   "tests": {
     "link-health.test.js": {
       "reason": "perennialism's check-links.js names the site's own repository in its User-Agent, not the organisation",
-      "base": "60fd70995b41"
+      "base": "58215e254403"
     }
   }
 }
