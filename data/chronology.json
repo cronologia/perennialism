@@ -6,8 +6,8 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/perennialism/",
-    "lastUpdated": "2026-07-30",
-    "dataQualityNote": "This is a work-in-progress dataset about a contested intellectual lineage whose political receptions are actively disputed. Every fact is cited; dates the sources dispute are flagged with a ? mark; and every characterization — above all about the Evola line, the alt-right reception, contested affiliations (Eliade) and living figures — is attributed to the scholar or actor making it, never asserted in the site's own voice. Corrections against published sources are welcome.",
+    "lastUpdated": "2026-12-26",
+    "dataQualityNote": "This is a work-in-progress dataset about a contested intellectual lineage whose political receptions are actively disputed. Every fact is cited; dates the sources dispute are flagged with a ? mark; and every characterization — above all about the Evola line, the alt-right reception, contested affiliations (Eliade) and living figures — is attributed to the scholar or actor making it, never asserted in the site's own voice. No date carries that mark at present, and some entries rest on encyclopedia articles alone: an unmarked date is one that a cited source gives, not one checked against a primary source. Corrections against published sources are welcome.",
     "threads": {
       "note": "These lanes are an editorial reading of this chronology, not a neutral index. Charting a school of IDEAS carries a risk the institutional chronologies do not: to periodize a body of thought is largely to periodize its RECEPTION, and how this school should be received is the contested question itself. So three things are stated rather than implied. There is no lane splitting 'the school' from 'its critics' — that division would manufacture a symmetry the sources do not support. The lane holding the political line is labelled as disputed, because whether Evola belongs INSIDE this school or among its appropriations is precisely what the sources argue about, and a lane cannot be allowed to settle it by filing. And the reception lanes hold READINGS, which the dataset's own titles already mark as such ('Read as concealment…', \"the 'islamization' reading\"). Events belong to several lanes where they belong to several storylines. What was considered and left out, and why, is recorded on issue #46.",
       "lanes": [
@@ -196,7 +196,6 @@
       "text": "Regnabit — revue universelle du Sacré-Cœur, founded in June 1921 by Fr. Félix Anizan OMI, carries nineteen Guénon articles between August/September 1925 and May 1927, the symbolist scholar Louis Charbonneau-Lassay having recruited him — the high point of his attempted rapprochement with Catholic milieux. Guénon's 12-page letter of 8 June 1928 to Charbonneau-Lassay closes the episode; Guénon blamed 'the hostility of some neo-scholastic milieus' (his framing), while Zoccatelli's study documents intra-congregational controversies around Anizan's Sacred Heart theology from 1923.",
       "sources": [
         "cesnur-zoccatelli",
-        "cesnur-guenon",
         "bertagni-regnabit"
       ],
       "threads": [
@@ -269,10 +268,10 @@
       "dateVerified": true,
       "place": "Milan, Italy",
       "title": "Evola's 'Revolt Against the Modern World'",
-      "text": "Julius Evola's political-heroic adaptation of Traditionalism subordinates the priestly to the regal — against Guénon's 1929 position; Guénon's review rejected key theses while granting the work's interest.",
+      "text": "Julius Evola's political-heroic adaptation of Traditionalism subordinates the priestly to the regal — against Guénon's 1929 position; Guénon's review in Le Voile d'Isis (May 1934) records reservations, among them that Evola tends to stress the royal aspect at the expense of the priestly one, and that his praise of early Buddhism is hard to understand from a traditional point of view. It still recognizes the merit and interest of the work as a whole and recommends it.",
       "sources": [
         "wikipedia-evola",
-        "gornahoor-letters"
+        "guenon-voile-isis"
       ],
       "threads": [
         "political-line"
@@ -328,7 +327,7 @@
       "dateVerified": true,
       "place": "London, England",
       "title": "'Peaks and Lamas'",
-      "text": "Marco Pallis's best-selling mountaineering-and-Buddhism book carries a Traditionalist reading of Tibet to a wide audience.",
+      "text": "Marco Pallis's first book draws on his Himalayan travels. It joins mountaineering to an account of Tibetan Buddhism as a traditional world still alive, and it has gone through many editions since.",
       "sources": [
         "wikipedia-pallis"
       ],
@@ -440,10 +439,12 @@
       "date": "1951-11-20",
       "dateVerified": true,
       "place": "Rome, Italy",
-      "title": "Evola tried and acquitted",
-      "text": "Arrested as alleged ideologue of the neofascist FAR, Evola declares himself 'superfascista' while denying party fascism, and is acquitted — the trial that fixes his postwar political persona.",
+      "title": "Evola tried and acquitted at first instance",
+      "text": "Arrested as the alleged ideologue of the neofascist FAR, Evola declares himself 'superfascista' while denying that he is a fascist. On 20 November 1951 the court of first instance acquits him. The case did not end there, and the sources disagree about the appeal. English Wikipedia, citing Staudenmaier (2025), says that he was convicted a few years later in a second trial. RigenerAzione Evola, a site sympathetic to him, says that the appeal court convicted him of glorifying fascism in the summer of 1954, and that an amnesty decreed on 19 December 1953 saved him from the conviction. Giovanni Sessa, reviewing the published trial documents for the Centro Studi La Runa, also a sympathetic site, says that three years after the acquittal the court did not proceed on that charge, because the amnesty had extinguished the offence. Neither the appeal judgment nor Staudenmaier's study was consulted here, so the accounts are recorded and not reconciled.",
       "sources": [
-        "wikipedia-evola"
+        "wikipedia-evola",
+        "rigenerazione-far",
+        "laruna-far"
       ],
       "threads": [
         "political-line"
@@ -530,7 +531,7 @@
       "dateVerified": true,
       "place": "London, England",
       "title": "'Temenos' launches",
-      "text": "Kathleen Raine, Keith Critchlow, Brian Keeble and Philip Sherrard found the review devoted to 'the arts of the imagination' — seed of the Temenos Academy (1990), of which the Prince of Wales (now King Charles III) has been patron since its founding.",
+      "text": "Kathleen Raine, Keith Critchlow, Brian Keeble and Philip Sherrard found the review devoted to 'the arts of the imagination' — seed of the Temenos Academy (founded in 1991 by its own account, in 1990 according to Wikipedia), of which the Prince of Wales (now King Charles III) has been patron since its founding.",
       "sources": [
         "wikipedia-temenos",
         "temenos-history"
@@ -545,10 +546,11 @@
       "dateVerified": true,
       "place": "Edinburgh, Scotland",
       "title": "Nasr's Gifford Lectures",
-      "text": "Seyyed Hossein Nasr delivers the Gifford Lectures, published as 'Knowledge and the Sacred' — per the Gifford records, the first Muslim and first non-Westerner to do so: the school's academic high-water mark.",
+      "text": "Seyyed Hossein Nasr delivers the Gifford Lectures, published as 'Knowledge and the Sacred' — the first Muslim to do so, per the Gifford archive, and also the first non-Westerner, per his official biography: the school's academic high-water mark.",
       "sources": [
-        "gifford-nasr",
-        "gifford-archives-nasr"
+        "gifford-archives-nasr",
+        "nasr-official-bio",
+        "gifford-nasr"
       ],
       "threads": [
         "school",
@@ -590,7 +592,7 @@
       "dateVerified": true,
       "place": "United States",
       "title": "The Anglophone republication of Evola",
-      "text": "The route by which Evola reached an English-speaking readership is a publishing history, and it is worth recording because the political reception this chronology tracks from 2017 onward runs through it. Inner Traditions International issued 'Revolt Against the Modern World' in English in 1995, per the edition record. The larger programme is now Arktos's: consulted on 30 July 2026, its own author listing carries twenty-four Evola titles, more than any other author on its list — ahead of Alexander Dugin at twenty-two and Guillaume Faye at twenty-one. That the same catalogue is the main Anglophone vehicle for both Evola and Dugin is a fact about the publisher's list, recorded here as such and not as a claim that the two bodies of work belong together. Arktos is a publisher of the European New Right and identitarian milieu, so on this question it is a participant in the reception rather than an observer of it, and its catalogue is cited only for its own composition. One limitation, stated rather than papered over: the storefront does not publish per-title release dates, so this republication wave is recorded by its endpoints and its present scale, and not as the series of dated releases the epic asked for. Closing that would need publisher records the public catalogue does not expose.",
+      "text": "The route by which Evola reached an English-speaking readership is a publishing history, and it is worth recording because the political reception this chronology tracks from 2017 onward runs through it. Inner Traditions International issued 'Revolt Against the Modern World' in English in 1995, per the edition record. The larger programme is now Arktos's: consulted on 26 December 2026, the author menu of its shop counts thirty-one Evola titles, more than for any other author, ahead of Alexander Dugin and Guillaume Faye at twenty-two each. The shop's own Evola page lists twenty-seven, so the count is approximate. That the same catalogue is the main Anglophone vehicle for both Evola and Dugin is a fact about the publisher's list, recorded here as such and not as a claim that the two bodies of work belong together. Arktos is a publisher of the European New Right and identitarian milieu, so on this question it is a participant in the reception rather than an observer of it, and its catalogue is cited only for its own composition. One limitation, stated rather than papered over: the storefront does not publish per-title release dates, so this republication wave is recorded by its endpoints and its present scale, and not as a series of dated releases. Closing that gap would need publisher records the public catalogue does not expose.",
       "sources": [
         "openlibrary-revolt-en-1995",
         "arktos-evola-collection"
@@ -652,9 +654,11 @@
       "dateVerified": true,
       "place": "Moscow, Russia",
       "title": "Dugin's 'Fourth Political Theory'",
-      "text": "Aleksandr Dugin's post-liberal ideology (English translation 2012) draws explicitly on Traditionalism, making him the key conduit of its vocabulary into Russian geopolitics — an Evolian-line reception, attributed as such.",
+      "text": "Aleksandr Dugin publishes his post-liberal political theory (English translation 2012). Charles Robert Sullivan and Amy Fisher-Smith (2020), as summarized by Mark Sedgwick, find three levels of historical narrative in the book: the Traditionalism of Guénon and Evola, then Carl Schmitt, then Heidegger. Sedgwick wrote in 2016 that Guénon and Evola played important roles in Dugin's early intellectual development, and that Heidegger had since become increasingly important to him. How much of the book is Traditionalist is therefore reported as these scholars' reading.",
       "sources": [
-        "wikipedia-dugin-4pt"
+        "wikipedia-dugin-4pt",
+        "sedgwick-blog-dugin-2020",
+        "sedgwick-blog-dugin-2016"
       ],
       "threads": [
         "political-line"
@@ -713,7 +717,7 @@
       "dateVerified": true,
       "place": "London, England",
       "title": "'Harmony' and the royal reception",
-      "text": "The Prince of Wales publishes 'Harmony: A New Way of Looking at Our World'; commentators — Sedgwick, Commonweal — read Traditionalist and Nasrian influence in it, though the book cites no Traditionalist sources. Reported strictly as attributed reception, never as affiliation.",
+      "text": "The Prince of Wales publishes 'Harmony: A New Way of Looking at Our World'; Mark Sedgwick, writing in Commonweal (9 May 2023), finds that its arguments closely resemble Nasr's and that its 'traditional philosophy' is much the same as the perennial philosophy. Sedgwick adds that the book cites no sources for these ideas, and that it is not clear whether the influence came from Nasr directly. Reported strictly as attributed reception, never as affiliation.",
       "sources": [
         "wikipedia-harmony",
         "commonweal-charles"
@@ -941,23 +945,27 @@
     },
     {
       "name": "Julius Evola",
-      "role": "The political adaptation: warrior-regal Traditionalism ('Revolt Against the Modern World', 1934), against Guénon's priority of the sacerdotal; never a fascist party member, self-styled 'superfascista' at his 1951 trial (acquitted); chief ideologue of the postwar Italian radical right per scholarship, revived by the 2010s alt-right.",
+      "role": "The political adaptation: warrior-regal Traditionalism ('Revolt Against the Modern World', 1934), against Guénon's priority of the sacerdotal; never a fascist party member, self-styled 'superfascista' at his 1951 trial (acquitted at first instance; the sources disagree on whether the 1954 appeal ended in a conviction or an amnesty); chief ideologue of the postwar Italian radical right per scholarship, revived by the 2010s alt-right.",
       "dates": "1898–1974",
       "country": "Italy",
       "sources": [
         "wikipedia-evola",
-        "cambridge-evola"
+        "cambridge-evola",
+        "rigenerazione-far",
+        "laruna-far"
       ]
     },
     {
       "name": "Seyyed Hossein Nasr",
-      "role": "The academic institutionalizer: Gifford Lectures 1981 ('Knowledge and the Sacred') — first Muslim Gifford lecturer per the Gifford records — 'sacred science' and Islamic environmentalism. He left Temple University in 1984 for George Washington University as University Professor of Islamic Studies and, per his official biography, that same year founded the Foundation for Traditional Studies, 'promoting traditional wisdom and publishing the journal Sophia'. His standing inside Schuon's order is the tariqa project's subject, not this one's.",
+      "role": "The academic institutionalizer: Gifford Lectures 1981 ('Knowledge and the Sacred') — first Muslim Gifford lecturer per the Gifford records — 'sacred science' and Islamic environmentalism. He left Temple University in 1984 for George Washington University as University Professor of Islamic Studies and, per his official biography, that same year founded the Foundation for Traditional Studies, 'promoting traditional wisdom and publishing the journal Sophia'. The university listed him as University Professor Emeritus when its page was consulted on 26 December 2026. His standing inside Schuon's order is the tariqa project's subject, not this one's.",
       "dates": "b. 1933",
       "country": "Iran / USA",
       "sources": [
         "wikipedia-nasr",
         "gifford-nasr",
-        "nasr-official-bio"
+        "nasr-official-bio",
+        "gifford-archives-nasr",
+        "gwu-nasr"
       ]
     },
     {
@@ -1089,9 +1097,9 @@
     },
     {
       "name": "Temenos Academy",
-      "founded": "1990",
+      "founded": "1990 or 1991 (sources differ)",
       "place": "London, England",
-      "relation": "Grew from the Temenos review (1980, Kathleen Raine and colleagues); initially housed in the Prince of Wales's Institute of Architecture, with Charles — now King Charles III — as patron since its founding. The institutional face of the school's arts-and-imagination wing; royal 'sympathies' beyond the documented patronage are reported only as attributed commentary.",
+      "relation": "Grew from the Temenos review (1980, Kathleen Raine and colleagues); initially housed in the Prince of Wales's Institute of Architecture, with Charles — now King Charles III — as patron since its founding. The Academy's own history gives 1991 as the founding year, while Wikipedia gives 1990; the same history says that the King renewed his patronage in 2024. The institutional face of the school's arts-and-imagination wing; royal 'sympathies' beyond the documented patronage are reported only as attributed commentary.",
       "url": "https://www.temenosacademy.org/",
       "sources": [
         "wikipedia-temenos",
@@ -1145,7 +1153,8 @@
         "sources": [
           "wikipedia-evola",
           "sedgwick-2023",
-          "oup-bannon"
+          "oup-bannon",
+          "guenon-voile-isis"
         ]
       },
       {
@@ -1159,7 +1168,7 @@
       },
       {
         "title": "The royal reception is attributed commentary",
-        "text": "King Charles III's Temenos patronage (documented since 1990, and self-disclosed in his 2006 Sacred Web address) and 'Harmony' (2010) are read by commentators — Sedgwick, Commonweal, The American Conservative, The Spectator — as showing Traditionalist and Nasrian influence; the book cites no Traditionalist sources, and no membership or self-identification exists. What is self-disclosed is reading, patronage and praise; Sedgwick, reporting the 2006 address, wrote expressly that it did not clarify the Prince's own personal position. Sympathies are reported as the commentators' claims — never as affiliation.",
+        "text": "King Charles III's Temenos patronage (documented since the Academy's founding in 1990 or 1991, and self-disclosed in his 2006 Sacred Web address) and 'Harmony' (2010) are read by commentators — Mark Sedgwick (in Commonweal and on his blog), Rod Dreher (The American Conservative), Theo Hobson (The Spectator) — as showing Traditionalist and Nasrian influence; the book cites no Traditionalist sources, and no membership or self-identification exists. What is self-disclosed is reading, patronage and praise; Sedgwick, reporting the 2006 address, wrote expressly that it did not clarify the Prince's own personal position. Sympathies are reported as the commentators' claims — never as affiliation.",
         "sources": [
           "commonweal-charles",
           "wikipedia-harmony",
@@ -1167,7 +1176,8 @@
           "sacredweb-hrh-2006",
           "sedgwick-blog-hrh-2006",
           "tac-dreher-charles",
-          "spectator-hobson-charles"
+          "spectator-hobson-charles",
+          "wikipedia-temenos"
         ]
       },
       {
@@ -1288,11 +1298,13 @@
             },
             {
               "name": "Lord Northbourne (Walter James)",
-              "detail": "Guénon/Burckhardt translator; coined 'organic farming', 1940",
+              "detail": "later a translator of Guénon, Schuon and Burckhardt",
               "sources": [
                 "paull-northbourne",
                 "sedgwick-blog-northbourne"
-              ]
+              ],
+              "edge": "indirect",
+              "edgeLabel": "introduced to Traditionalism by Pallis, after coining 'organic farming' in 1940 (Paull, per Sedgwick)"
             },
             {
               "name": "Mircea Eliade",
@@ -1310,10 +1322,11 @@
       },
       {
         "title": "The political adaptation — a separate line (Evola)",
-        "summary": "Evola's political-heroic reading subordinated the priestly to the regal, against Guénon's 1929 priority of the sacerdotal; Guénon's own reviews rejected key theses. Its postwar radical-right receptions are attributed to the scholar or actor asserting them — never to the Guénonian school itself.",
+        "summary": "Evola's political-heroic reading subordinated the priestly to the regal, against Guénon's 1929 priority of the sacerdotal; Guénon's own review of 1934 recorded reservations on that point while recommending the book. Its postwar radical-right receptions are attributed to the scholar or actor asserting them — never to the Guénonian school itself.",
         "sources": [
           "wikipedia-evola",
-          "sedgwick-2023"
+          "sedgwick-2023",
+          "guenon-voile-isis"
         ],
         "separate": true,
         "root": {
@@ -1328,9 +1341,11 @@
               "name": "Aleksandr Dugin",
               "detail": "'The Fourth Political Theory', 2009",
               "edge": "indirect",
-              "edgeLabel": "Evolian-line reception into Russian geopolitics (attributed)",
+              "edgeLabel": "important in Dugin's early development, with Guénon (per Sedgwick)",
               "sources": [
-                "wikipedia-dugin-4pt"
+                "wikipedia-dugin-4pt",
+                "sedgwick-blog-dugin-2016",
+                "sedgwick-blog-dugin-2020"
               ]
             },
             {
@@ -1376,10 +1391,9 @@
       "id": "corpus",
       "label": "Traditionalist corpus",
       "start": 1921,
-      "note": "The school's continuous published output, from Guénon's first books (1921) to Sedgwick's scholarly synthesis (2023).",
+      "note": "The school's published output, from Guénon's first books (1921) onward. Scholarship about the school, such as Mark Sedgwick's, is not part of it.",
       "sources": [
-        "wikipedia-traditionalism",
-        "sedgwick-2023"
+        "wikipedia-traditionalism"
       ]
     },
     "branches": [
@@ -1427,9 +1441,9 @@
       {
         "id": "schuon",
         "label": "Frithjof Schuon",
-        "year": 1948,
+        "year": 1935,
         "end": 1998,
-        "note": "From 'The Transcendent Unity of Religions' (1948) across some twenty books to his death in 1998.",
+        "note": "From his first book, 'Leitgedanken zur Urbesinnung' (1935), through 'The Transcendent Unity of Religions' (1948) and some twenty further books, to his death in 1998.",
         "sources": [
           "wikipedia-schuon"
         ]
@@ -1655,7 +1669,7 @@
     },
     {
       "id": "gifford-archives-nasr",
-      "title": "Seyyed Hossein Nasr — Gifford archives (first Muslim and non-Westerner)",
+      "title": "Seyyed Hossein Nasr — Gifford archives ('The first Muslim to deliver the Gifford Lectures')",
       "url": "https://giffordarchives.org/lecturers/seyyed-hossein-nasr",
       "publisher": "Gifford Lectures archives",
       "type": "archive"
@@ -1734,7 +1748,8 @@
       "title": "PierLuigi Zoccatelli, 'René Guénon and Louis Charbonneau-Lassay: notes on an unpublished correspondence' (CESNUR)",
       "url": "https://www.cesnur.org/testi/bryn/br_plz.htm",
       "publisher": "CESNUR / PierLuigi Zoccatelli",
-      "type": "academic"
+      "type": "academic",
+      "publisherNote": "paper read at the CESNUR conference of June 1999; a second copy of the same paper is at cesnur.org/paraclet/guenon.html"
     },
     {
       "id": "frwiki-guenon-homme",
@@ -1760,13 +1775,6 @@
       "type": "database"
     },
     {
-      "id": "cesnur-guenon",
-      "title": "Guénon and the Regnabit episode (Charbonneau-Lassay correspondence)",
-      "url": "https://www.cesnur.org/paraclet/guenon.html",
-      "publisher": "CESNUR",
-      "type": "academic"
-    },
-    {
       "id": "bertagni-regnabit",
       "title": "Guénon's Regnabit articles — scholarly edition (PDF)",
       "url": "http://www.gianfrancobertagni.it/materiali/reneguenon/regnabit.pdf",
@@ -1779,14 +1787,6 @@
       "url": "https://lexicon.cnr.it/ojs/index.php/LP/article/view/655",
       "publisher": "CNR Lexicon Philosophicum",
       "type": "academic"
-    },
-    {
-      "id": "gornahoor-letters",
-      "title": "Guénon–Evola correspondence (eleven letters, 1930–1951)",
-      "url": "https://gornahoor.net/?p=4489",
-      "publisher": "Gornahoor",
-      "publisherNote": "Evolian-sympathetic site — labeled as such",
-      "type": "analysis"
     },
     {
       "id": "oup-bannon",
@@ -1812,9 +1812,9 @@
     },
     {
       "id": "commonweal-charles",
-      "title": "King Charles's coronation, Traditionalism, Nasr, Guénon and environmentalism",
+      "title": "Mark Sedgwick, 'King Charles’s Traditionalism' (Commonweal, 9 May 2023)",
       "url": "https://www.commonwealmagazine.org/king-charles-coronation-traditionalism-nasr-guenon-environmentalism",
-      "publisher": "Commonweal",
+      "publisher": "Mark Sedgwick / Commonweal",
       "type": "analysis"
     },
     {
@@ -1907,130 +1907,130 @@
     },
     {
       "id": "olavo-cof-015",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 015, 18 July 2009 — on Guénon and Schuon as pioneers of an 'islamization of the West', and on having no proof of it",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 015, 18 July 2009",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 015), 18 July 2009",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Guénon and Schuon as pioneers of an 'islamization of the West', and on having no proof of it. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-041",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 041, 16 January 2010 — on Schuon's declared aim of islamizing the West, and against Guénon as an 'infallible compass'",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 041, 16 January 2010",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 041), 16 January 2010",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Schuon's declared aim of islamizing the West, and against Guénon as an 'infallible compass'. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-005",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 005, 25 April 2009 — on the Traditionalist School as concealment rather than error, on Guénon's metaphysical versus historical Orient, and on his French style",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 005, 25 April 2009",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 005), 25 April 2009",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on the Traditionalist School as concealment rather than error, on Guénon's metaphysical versus historical Orient, and on his French style. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-028",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 028, 17 October 2009 — on the common metaphysics of the religions as proved, on where he stops short of it, and on an undeclared Islamic aim he ascribes to Guénon and Schuon",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 028, 17 October 2009",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 028), 17 October 2009",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on the common metaphysics of the religions as proved, on where he stops short of it, and on an undeclared Islamic aim he ascribes to Guénon and Schuon. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-038",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 038, 26 December 2009 — on a common metaphysics existing across the traditions while no standpoint stands above the religions",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 038, 26 December 2009",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 038), 26 December 2009",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on a common metaphysics existing across the traditions while no standpoint stands above the religions. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-088",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 088, 18 December 2010 — against Guénon's metaphysical realization as a perspective beyond salvation",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 088, 18 December 2010",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 088), 18 December 2010",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: against Guénon's metaphysical realization as a perspective beyond salvation. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-092",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 092, 29 January 2011 — on why he holds any perspective beyond salvation to be a bluff, and on the Vedantic doctrine of the multiple states of being",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 092, 29 January 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 092), 29 January 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on why he holds any perspective beyond salvation to be a bluff, and on the Vedantic doctrine of the multiple states of being. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-099",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 099, 26 March 2011 — on Dugin's appeal to Guénon and Evola for a holistic Eurasianism, and on being called a Guénonian heretic in Brazil",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 099, 26 March 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 099), 26 March 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Dugin's appeal to Guénon and Evola for a holistic Eurasianism, and on being called a Guénonian heretic in Brazil. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-101",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 101, 9 April 2011 — on Schuon's transcendent unity of religions as a theory he holds correct and reads narrowly",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 101, 9 April 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 101), 9 April 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Schuon's transcendent unity of religions as a theory he holds correct and reads narrowly. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-105",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 105, 7 May 2011 — on Dugin's classification of him as a Brazilian Traditionalist, and on Guénon's counter-initiation geography against a Eurasianist reading",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 105, 7 May 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 105), 7 May 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'), but this aula is one of the fourteen whose header dates the projects' dating review measured as inconsistent with their neighbours: aulas 105 and 106 carry 7 May and 4 May 2011 respectively, a mutual three-day inversion. The week is not in doubt and neither header has been corrected — the header is the evidence — but the order of the two lectures within that week is not settled, and this date is cited with that caveat. The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Dugin's classification of him as a Brazilian Traditionalist, and on Guénon's counter-initiation geography against a Eurasianist reading. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'), but this aula is one of the fourteen whose header dates the projects' dating review measured as inconsistent with their neighbours: aulas 105 and 106 carry 7 May and 4 May 2011 respectively, a mutual three-day inversion. The week is not in doubt and neither header has been corrected — the header is the evidence — but the order of the two lectures within that week is not settled, and this date is cited with that caveat. The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-106",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 106, 4 May 2011 — on Dugin's position as a crossing of Traditionalism with Bolshevism, and on Guénon's Le Théosophisme against Blavatsky",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 106, 4 May 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 106), 4 May 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'), but this aula is one of the fourteen whose header dates the projects' dating review measured as inconsistent with their neighbours: aulas 105 and 106 carry 7 May and 4 May 2011 respectively, a mutual three-day inversion. The week is not in doubt and neither header has been corrected — the header is the evidence — but the order of the two lectures within that week is not settled, and this date is cited with that caveat. The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Dugin's position as a crossing of Traditionalism with Bolshevism, and on Guénon's Le Théosophisme against Blavatsky. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form'), but this aula is one of the fourteen whose header dates the projects' dating review measured as inconsistent with their neighbours: aulas 105 and 106 carry 7 May and 4 May 2011 respectively, a mutual three-day inversion. The week is not in doubt and neither header has been corrected — the header is the evidence — but the order of the two lectures within that week is not settled, and this date is cited with that caveat. The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-131",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 131, 19 November 2011 — against Guénon's esoteric organizations as the carriers of symbolism, and on the shaykh he names as Guénon's initiator",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 131, 19 November 2011",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 131), 19 November 2011",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: against Guénon's esoteric organizations as the carriers of symbolism, and on the shaykh he names as Guénon's initiator. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-151",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 151, 21 April 2012 — on the transcendent unity of religions as a claim about metaphysics and not about God's action in time",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 151, 21 April 2012",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 151), 21 April 2012",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on the transcendent unity of religions as a claim about metaphysics and not about God's action in time. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-206",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 206, 1 June 2013 — denying that he introduced Guénon and Evola to Brazil",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 206, 1 June 2013",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 206), 1 June 2013",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form-ordinal' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: denying that he introduced Guénon and Evola to Brazil. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form-ordinal' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-225",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 225, 26 October 2013 — on Guénon's influence in French Catholic milieux, the Daniélou debate, and a claimed Ratzinger endorsement",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 225, 26 October 2013",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 225), 26 October 2013",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Guénon's influence in French Catholic milieux, the Daniélou debate, and a claimed Ratzinger endorsement. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-246",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 246, 19 April 2014 — expounding Guénon's theory of initiation against the Catholic sacraments",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 246, 19 April 2014",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 246), 19 April 2014",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: expounding Guénon's theory of initiation against the Catholic sacraments. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
@@ -2043,42 +2043,42 @@
     },
     {
       "id": "olavo-cof-040",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 040, 9 January 2010 — crediting Guénon, Titus Burckhardt and Jean Borella with restoring the perception of symbolism",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 040, 9 January 2010",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 040), 9 January 2010",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: crediting Guénon, Titus Burckhardt and Jean Borella with restoring the perception of symbolism. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-057",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 057, 8 May 2010 — on the recovery of symbolic understanding having come through the Sufi turuq, Guénon and Schuon, with thanks owed",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 057, 8 May 2010",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 057), 8 May 2010",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on the recovery of symbolic understanding having come through the Sufi turuq, Guénon and Schuon, with thanks owed. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-163",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 163, 14 July 2012 — recommending Schuon's L'Œil du Cœur — a great expositor, though under suspicion in other respects",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 163, 14 July 2012",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 163), 14 July 2012",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: recommending Schuon's L'Œil du Cœur — a great expositor, though under suspicion in other respects. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-203",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 203, 11 May 2013 — crediting Schuon with settling whether logic binds God",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 203, 11 May 2013",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 203), 11 May 2013",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: crediting Schuon with settling whether logic binds God. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
       "id": "olavo-cof-211",
-      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 211, 13 July 2013 — on Schuon as coiner of the transcendent unity of religions, and the impasse he died leaving",
+      "title": "Olavo de Carvalho, Curso Online de Filosofia, aula 211, 13 July 2013",
       "url": "https://archive.org/details/COFemAudio",
       "publisher": "Olavo de Carvalho, recorded lecture (Curso Online de Filosofia, aula 211), 13 July 2013",
-      "publisherNote": "Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
+      "publisherNote": "Subject cited: on Schuon as coiner of the transcendent unity of religions, and the impasse he died leaving. Brazilian essayist and right-wing political commentator. Reception of the school, never a finding about it: he is a post-Traditionalist critic, and on Schuon's order an interested participant-witness — per Mark Sedgwick's obituary notice he was briefly a Maryami and Schuon's khalifa in Brazil during the 1980s, while the sibling cronologia/tariqa project records his appointment there as muqaddam; that divergence is recorded there and not resolved here. Aula number and date are those recorded in the community transcription corpus's manifest (dateProvenance 'header-long-form' — read from the transcription's own header, never inferred). The text is a community transcription that has not been checked against the audio, so everything drawn from it is paraphrase and never quotation. Audio of record: the COFemAudio collection.",
       "type": "testimony"
     },
     {
@@ -2135,11 +2135,57 @@
     },
     {
       "id": "arktos-evola-collection",
-      "title": "Arktos — Julius Evola collection and author listing (consulted 30 July 2026)",
-      "url": "https://arktos.com/collections/julius-evola",
+      "title": "Arktos — Julius Evola author page and shop author menu (consulted 26 December 2026)",
+      "url": "https://arktos.com/book-author/julius-evola/",
       "publisher": "Arktos Media",
       "publisherNote": "a publisher of the European New Right and identitarian milieu, i.e. a participant in the reception this entry describes, not a neutral observer of it. Cited only for its own catalogue composition.",
       "type": "index"
+    },
+    {
+      "id": "guenon-voile-isis",
+      "title": "René Guénon, review of J. Evola, 'Rivolta contro il Mondo moderno' (Le Voile d'Isis, no. 173, May 1934), in 'Articles et comptes rendus pour Le Voile d'Isis (1925-1935)'",
+      "url": "https://archive.org/details/rene-guenon-articles-et-comptes-rendus-pour-le-voile-d-isis-1925-1935",
+      "publisher": "Internet Archive",
+      "publisherNote": "Guénon's own reviews, in a modern compilation uploaded by a reader; read in its machine-made text layer",
+      "type": "archive"
+    },
+    {
+      "id": "rigenerazione-far",
+      "title": "'Evola al processo ai F.A.R.: premessa' (27 September 2016)",
+      "url": "https://www.rigenerazionevola.it/evola-al-processo-ai-f-a-r-premessa/",
+      "publisher": "RigenerAzione Evola",
+      "publisherNote": "Evolian-sympathetic site — labeled as such; its account of the 1954 appeal is in an editor's note",
+      "type": "analysis"
+    },
+    {
+      "id": "laruna-far",
+      "title": "Giovanni Sessa, 'Il filosofo in prigione. Il processo Evola-F.A.R. del 1951'",
+      "url": "https://www.centrostudilaruna.it/il-filosofo-in-prigione-il-processo-evola-f-a-r-del-1951.html",
+      "publisher": "Centro Studi La Runa",
+      "publisherNote": "Evolian-sympathetic site — labeled as such; a review of the published trial documents",
+      "type": "analysis"
+    },
+    {
+      "id": "sedgwick-blog-dugin-2016",
+      "title": "Dugin, Evola and Heidegger (Traditionalists blog, 24 April 2016)",
+      "url": "https://traditionalistblog.blogspot.com/2016/04/dugin-guenon-and-heidegger.html",
+      "publisher": "Mark Sedgwick",
+      "type": "academic"
+    },
+    {
+      "id": "sedgwick-blog-dugin-2020",
+      "title": "Dugin, Evola, 4chan, Arktos (and this blog) (Traditionalists blog, 20 May 2020)",
+      "url": "https://traditionalistblog.blogspot.com/2020/05/dugin-evola-4chan-arktos-and-this-blog.html",
+      "publisher": "Mark Sedgwick",
+      "publisherNote": "summarizes chapter 7, by Sullivan and Fisher-Smith, of 'Far-Right Revisionism and the End of History' (Routledge, 2020); the chapter itself was not consulted",
+      "type": "academic"
+    },
+    {
+      "id": "gwu-nasr",
+      "title": "Nasr, Seyyed Hossein — University Professor Emeritus",
+      "url": "https://religion.columbian.gwu.edu/seyyed-nasr",
+      "publisher": "George Washington University",
+      "type": "official"
     }
   ]
 }

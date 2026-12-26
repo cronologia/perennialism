@@ -107,7 +107,7 @@ re-measured in this repo on 2026-07-26.
 - **`Guenon` (unaccented, capitalized) — ZERO hits in `data/chronology.json`.**
   The prose writes `Guénon` 84 times and never the ASCII form. Case-insensitive
   `guenon` returns 32, but *all* of them are reference ids and URL slugs
-  (`wikipedia-guenon`, `cesnur-guenon`, `frwiki-guenon-homme`) — no prose. **Search
+  (`wikipedia-guenon`, `montfort-carta-guenon-olavo`, `frwiki-guenon-homme`) — no prose. **Search
   `Guénon` for content, `guenon` for reference ids.** The vaulted transcripts
   invert this: they are auto-captions and mostly write `guenon` unaccented.
 - **`Etudes Traditionnelles` (unaccented) — ZERO in the dataset**; `Études
