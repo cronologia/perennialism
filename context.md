@@ -13,9 +13,10 @@ metaphysical turn, 1932) and **Frithjof Schuon** ('The Transcendent Unity of
 Religions', 1948), holding that all orthodox religions transmit one perennial
 truth and reading modernity as its loss. House journal: *Études
 Traditionnelles* (Paris, 1936–1992). Academic high-water mark: Nasr's 1981
-Gifford Lectures (first Muslim Gifford lecturer, per the Gifford records).
-Unexpected exports: Lord Northbourne coined "organic farming" (1940); the
-Temenos Academy carries the arts wing under royal patronage.
+Gifford Lectures (first Muslim Gifford lecturer, per the Gifford archive).
+Adjacent: Lord Northbourne coined "organic farming" (1940) before he met
+Traditionalism, on Paull's account; the Temenos Academy carries the arts wing
+under royal patronage.
 
 **This repo covers the school of ideas.** The initiatic/organizational
 history of Schuon's order is the sibling `cronologia/tariqa` — events belong
@@ -51,11 +52,11 @@ argue for or against the school.
 
 ## State of the dataset
 
-`data/chronology.json` currently holds **45 events (1540–2023)**, 14 figures,
-6 organizations, 6 summary facts, a 9-item disambiguation block and **75
+`data/chronology.json` currently holds **53 events (1540–2023)**, 14 figures,
+6 organizations, 6 summary facts, a 9-item disambiguation block and **96
 references** — encyclopedia, academic, primary, analysis, official sites, news,
 plus the mined-source types added in July 2026 (*academic interview*, *primary
-footage*, *commentary*, *testimony*). Eleven of the testimony references are
+footage*, *commentary*, *testimony*). Twenty-one of the testimony references are
 individual lectures of Olavo de Carvalho's *Curso Online de Filosofia*, cited by
 aula number and lecture date per `cronologia/archive` ADR-0005; two of them
 (aulas 105 and 106) carry the `archive#20` header-date caveat in the reference
@@ -93,7 +94,7 @@ as links into `cronologia/glossary` (currently `philosophia-perennis` and
 and covered by `test/glossary-links.test.js`.
 
 **Preservation.** `scripts/archive-refs.js` records Wayback snapshots into
-`data/archives.json` (40 of 48 references snapshotted at last run), which
+`data/archives.json` (every reference except the Internet Archive's own items at last run), which
 `build.js` renders as an "archived" fallback link beside each source;
 `scripts/check-links.js` reports rot without ever editing data. Both run
 out-of-band or from `.github/workflows/wayback.yml` and `link-health.yml` — the
@@ -114,6 +115,9 @@ Recorded in the data as attributed, dated prose rather than silently resolved:
 - **Schuon's French first editions** (1953 / 1961 / 1970) still await the
   standard bibliography; the official `fschuon.info` bibliography page is
   cited and remains unsnapshotted.
+- **Evola's 1954 appeal** — he was acquitted on 20 November 1951; the sources
+  then disagree on whether the appeal ended in a conviction or in an amnesty.
+- **Temenos Academy's founding** — 1991 by its own history, 1990 per Wikipedia.
 - **The Eliade debate** and **Teitelbaum's stronger claims** are presented as
   live scholarly disputes, with the dissenting reviews cited alongside.
 
@@ -138,5 +142,5 @@ Traditionalists blog) · Hanegraaff ('Esotericism and the Academy' 2012) ·
 Wikipedia EN/FR for the corpus scaffolding · Gifford records · the IAPSOP
 digitized run of Études Traditionnelles · CESNUR on the Regnabit episode ·
 Paull on Northbourne · Marino in *Aries* (Brill) and the Scagno volume on the
-Eliade question · labeled perspective sources (Gornahoor as
-Evolian-sympathetic; Foreign Affairs' skeptical Teitelbaum review).
+Eliade question · labeled perspective sources (RigenerAzione Evola
+and Centro Studi La Runa as Evolian-sympathetic; Foreign Affairs' skeptical Teitelbaum review).

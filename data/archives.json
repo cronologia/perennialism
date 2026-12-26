@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "http://iapsop.com/archive/materials/etudes_traditionnelles/": {
       "archiveUrl": "https://web.archive.org/web/20260618220513/https://iapsop.com/archive/materials/etudes_traditionnelles/",
@@ -17,6 +17,12 @@
       "archiveUrl": "https://web.archive.org/web/20210412202249/https://www.theamericanconservative.com/articles/philosopher-prince/",
       "timestamp": "20210412202249",
       "checkedAt": "2026-08-03"
+    },
+    "https://arktos.com/book-author/julius-evola/": {
+      "refId": "arktos-evola-collection",
+      "archiveUrl": "https://web.archive.org/web/20260810065338/https://arktos.com/book-author/julius-evola/",
+      "timestamp": "20260810065338",
+      "checkedAt": "2026-12-26"
     },
     "https://arktos.com/collections/julius-evola": {
       "refId": "arktos-evola-collection",
@@ -222,6 +228,12 @@
       "timestamp": "20260309122857",
       "checkedAt": "2026-07-27"
     },
+    "https://religion.columbian.gwu.edu/seyyed-nasr": {
+      "refId": "gwu-nasr",
+      "archiveUrl": "https://web.archive.org/web/20260810193826/https://religion.columbian.gwu.edu/seyyed-nasr",
+      "timestamp": "20260810193826",
+      "checkedAt": "2026-12-26"
+    },
     "https://spectator.com/article/the-esoteric-creed-of-king-charles/": {
       "refId": "spectator-hobson-charles",
       "archiveUrl": "https://web.archive.org/web/20260630100251/https://spectator.com/article/the-esoteric-creed-of-king-charles/",
@@ -238,9 +250,21 @@
       "archiveUrl": "https://web.archive.org/web/20250810103634/https://traditionalistblog.blogspot.com/2014/07/lord-northbourne-organic-agriculture.html",
       "timestamp": "20250810103634"
     },
+    "https://traditionalistblog.blogspot.com/2016/04/dugin-guenon-and-heidegger.html": {
+      "refId": "sedgwick-blog-dugin-2016",
+      "archiveUrl": "https://web.archive.org/web/20261112172129/https://traditionalistblog.blogspot.com/2016/04/dugin-guenon-and-heidegger.html",
+      "timestamp": "20261112172129",
+      "checkedAt": "2026-12-26"
+    },
     "https://traditionalistblog.blogspot.com/2017/03/more-on-bannon-and-evola.html": {
       "archiveUrl": "https://web.archive.org/web/20260515172909/https://traditionalistblog.blogspot.com/2017/03/more-on-bannon-and-evola.html",
       "timestamp": "20260515172909"
+    },
+    "https://traditionalistblog.blogspot.com/2020/05/dugin-evola-4chan-arktos-and-this-blog.html": {
+      "refId": "sedgwick-blog-dugin-2020",
+      "archiveUrl": "https://web.archive.org/web/20260922192644/https://traditionalistblog.blogspot.com/2020/05/dugin-evola-4chan-arktos-and-this-blog.html",
+      "timestamp": "20260922192644",
+      "checkedAt": "2026-12-26"
     },
     "https://traditionalistblog.blogspot.com/2022/02/new-article-on-mircea-eliade-and.html": {
       "archiveUrl": "https://web.archive.org/web/20231204112051/https://traditionalistblog.blogspot.com/2022/02/new-article-on-mircea-eliade-and.html",
@@ -298,6 +322,12 @@
       "timestamp": "20260803100504",
       "checkedAt": "2026-08-03"
     },
+    "https://www.centrostudilaruna.it/il-filosofo-in-prigione-il-processo-evola-f-a-r-del-1951.html": {
+      "refId": "laruna-far",
+      "archiveUrl": "https://web.archive.org/web/20260713062815/https://www.centrostudilaruna.it/il-filosofo-in-prigione-il-processo-evola-f-a-r-del-1951.html",
+      "timestamp": "20260713062815",
+      "checkedAt": "2026-12-26"
+    },
     "https://www.cesnur.org/paraclet/guenon.html": {
       "archiveUrl": "https://web.archive.org/web/20260108134938/https://www.cesnur.org/paraclet/guenon.html",
       "timestamp": "20260108134938"
@@ -353,6 +383,12 @@
       "archiveUrl": "https://web.archive.org/web/20221228185458/https://www.researchgate.net/publication/263506175_Lord_Northbourne_the_man_who_invented_organic_farming_a_biography",
       "timestamp": "20221228185458",
       "checkedAt": "2026-07-24"
+    },
+    "https://www.rigenerazionevola.it/evola-al-processo-ai-f-a-r-premessa/": {
+      "refId": "rigenerazione-far",
+      "archiveUrl": "https://web.archive.org/web/20260815134744/https://www.rigenerazionevola.it/evola-al-processo-ai-f-a-r-premessa/",
+      "timestamp": "20260815134744",
+      "checkedAt": "2026-12-26"
     },
     "https://www.seyyedhosseinnasr.com/about/biography": {
       "refId": "nasr-official-bio",
