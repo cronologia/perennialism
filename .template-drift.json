@@ -3,13 +3,13 @@
   "customized": {
     "renderPage": {
       "reason": "page order: the storylines table opens the page beside the spine",
-      "base": "fde8750944c2"
+      "base": "9e45df78666d"
     }
   },
   "tests": {
     "link-health.test.js": {
       "reason": "perennialism's check-links.js names the site's own repository in its User-Agent, not the organisation",
-      "base": "58215e254403"
+      "base": "df74a186b286"
     }
   }
 }
